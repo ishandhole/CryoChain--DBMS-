@@ -1,0 +1,24 @@
+# ============================================================
+#  .gitignore — Files NOT to push to GitHub
+# ============================================================
+
+# Environment files — contain passwords and secrets
+.env
+.env.local
+.env.production
+
+# Node modules — reinstalled with npm install
+node_modules/
+
+# Uploaded compliance documents (too large for Git)
+uploads/
+
+# React production build
+build/
+
+# Mac OS junk
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#06080f" />
+    <meta name="description" content="CryoChain — Cold Chain Supply and Logistics Platform" />
+
+    <title>CryoChain</title>
+
+    <!--
+      Leaflet CSS — required for the Live Map page.
+      Leaflet draws the world map using OpenStreetMap tiles.
+    -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+    <!--
+      IBM Plex Mono font — used throughout the UI.
+      Loaded from Google Fonts.
+    -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Reset browser default margins and make the background match the app */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #06080f;
+        color: #dde6f5;
+        font-family: 'IBM Plex Mono', monospace;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* Scrollbar styling to match the dark theme */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #06080f;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1c2638;
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #334155;
+      }
+
+      /* Remove focus outline on buttons (we style our own) */
+      button:focus {
+        outline: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!--
+      React mounts the entire app inside this div.
+      The src/index.js file finds this element by id="root".
+    -->
+    <div id="root"></div>
+  </body>
+</html>
